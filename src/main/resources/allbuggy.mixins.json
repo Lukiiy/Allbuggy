@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.lukiiy.allbuggy.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SharedConstantsMixin"
+  ],
+  "client": [
+    "DebugConfigMixin",
+    "ScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

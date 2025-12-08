@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "allbuggy",
+  "version": "${version}",
+  "name": "AllBuggy",
+  "description": "Enables all debug flags & adds more settings to the F3 config screen",
+  "authors": ["Lukiiy"],
+  "contact": {
+    "issues": "https://github.com/Lukiiy/AllBuggy/issues",
+    "sources": "https://github.com/Lukiiy/AllBuggy/"
+  },
+  "license": "BSD-3-Clause",
+  "icon": "assets/allbuggy/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.lukiiy.allbuggy.client.AllbuggyClient"
+    ],
+    "main": [
+      "me.lukiiy.allbuggy.Allbuggy"
+    ]
+  },
+  "mixins": [
+    "allbuggy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}
